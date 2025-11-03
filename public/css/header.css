@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css?family=Montserrat:400,500,600,700|Poppins:400,500&display=swap');
+
+header{
+    box-shadow: 1px 4px 5px rgba(0, 0, 0, 0.5);
+    width: 100%;
+}
+
+.nav{
+    width: 100%;
+    background-color: black;
+    padding:20px 100px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    font-family: 'Poppins',sans-serif;
+    font-size: 18px;
+}
+
+.logo-img{
+    margin-bottom: -8px;
+}
+
+.logo a{
+    color:white;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+li{
+    display: inline-block;
+    margin-right: 20px;
+}
+
+li a{
+    color:white;
+    text-decoration: none;
+    font-weight: 300 ;
+}
+
+
+.img-profile{
+    width: 50px;
+    height: 50px;
+    border-radius: 55%;
+    margin-bottom: -15px;
+}
+
+
+
+.border-bottom:hover{
+    border-bottom: 2px solid white;
+}
+
+nav .menu-btn i{
+    color:white;
+    font-size: 22px;
+    cursor: pointer;
+    display: none;
+}
+
+#menu-butao{
+    display: none;
+}
+
+@media (max-width:940px){
+    nav .menu-btn i{
+        display: block;
+    }
+    #menu-butao:checked ~ .menu-btn i::before{
+        content:"\f00d";
+    }
+    nav ul{
+        position: fixed;
+        top: 70px;
+        right:-100%;
+        background: rgb(12, 12, 12);
+        height: 100vh; 
+        width: 100%;
+        z-index: 999;
+        text-align: center;
+        transition: all 0.3s ease;
+    }
+    #menu-butao:checked ~ ul{
+        right: 0%;
+    }
+    nav ul li{
+        display: block;
+        margin: 60px 0;
+    }
+}
+
+@media (max-width:500px){
+    .nav{
+        padding: 20px 20px;
+    }
+}

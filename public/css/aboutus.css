@@ -1,0 +1,190 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.background_image {
+    position: relative;
+    z-index: -1;
+    background: url('../imagens/background-aboutus.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.rectangle {
+    position: relative;
+    height:100%;
+    left: 50%;
+    z-index: 1;
+    transform: translateX(-50%);
+    background: #CC4646;
+    padding: 20px;
+    width: calc(100% - 40px);
+    box-shadow: 0px 0px 9px 0px #ff0000;
+    border-radius: 5px;
+    margin-top: 20px; 
+    margin-bottom: 20px; 
+
+}
+.rectangle h1 {
+    font-size: 30px;
+    color: rgb(0, 0, 0);
+    text-align: center;
+}
+
+.rectangle-container {
+    display: flex;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.rectangle-left,
+.rectangle-center,
+.rectangle-right {
+    position: relative;
+    top: 5%;
+    padding: 20px;
+    width: 32%;
+    text-align: justify;
+    font-weight: bold;
+    color: rgb(245, 177, 177);
+    height: 500px;
+    box-shadow: 0px 0px 9px 0px #C85050;
+}
+
+.rectangle-left p,
+.rectangle-center p,
+.rectangle-right p {
+    font-size: 20px;
+}
+
+.rectangle-left h1,
+.rectangle-center h1,
+.rectangle-right h1 {
+    font-size: 26px;
+    text-align: center;
+    text-decoration: underline;
+}
+
+.rectangle-left {
+    left: 1%; 
+    background-image: url('../imagens/logo2.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.rectangle-center {
+    left: 2%; 
+    background-image: url('../imagens/logo3.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.rectangle-right {
+    left: 3%; 
+    background-image: url('../imagens/logo4.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+@media screen and (max-width: 1358px){
+    .rectangle h1 {
+        font-size: 27px; 
+    }
+}
+@media screen and (max-width: 1231px){
+    .rectangle h1 {
+        font-size: 24px; 
+    }
+}
+@media screen and (max-width: 1103px) {
+    .rectangle-left p,
+    .rectangle-center p,
+    .rectangle-right p {
+        font-size: 16px;
+    }
+
+    .rectangle h1 {
+        font-size: 20px; 
+    }
+}
+@media screen and (max-width: 933px){
+    .rectangle-left h1,
+    .rectangle-center h1,
+    .rectangle-right h1 {
+        font-size: 20px;
+    }
+
+    .rectangle h1 {
+        font-size: 17px; 
+    }
+}
+
+@media screen and (max-width: 805px){
+    .rectangle-left p,
+    .rectangle-center p,
+    .rectangle-right p {
+        font-size: 12px;
+    }
+    .rectangle-left h1,
+    .rectangle-center h1,
+    .rectangle-right h1 {
+        font-size: 17px;
+    }
+
+    .rectangle h1 {
+        font-size: 15px; 
+    }
+}
+@media screen and (max-width: 719px){
+    .rectangle-left h1,
+    .rectangle-center h1,
+    .rectangle-right h1 {
+        font-size: 15px;
+    }
+
+    .rectangle h1 {
+        font-size: 13px; 
+    }
+}
+
+@media screen and (max-width: 634px){
+    .rectangle-left h1,
+    .rectangle-center h1,
+    .rectangle-right h1 {
+        font-size: 14px;
+    }
+
+    .rectangle h1 {
+        font-size: 12px; 
+    }
+}
+
+@media (max-width: 467px) {
+    .rectangle-left p,
+    .rectangle-center p,
+    .rectangle-right p {
+        font-size: 10px;
+    }
+    .rectangle-left h1,
+    .rectangle-center h1,
+    .rectangle-right h1 {
+        font-size: 13px;
+    }
+}
+
+@media screen and (max-width: 378px){
+    .rectangle-left p,
+    .rectangle-center p,
+    .rectangle-right p {
+        font-size: 9px;
+    }
+    .rectangle-left h1,
+    .rectangle-center h1,
+    .rectangle-right h1 {
+        font-size: 12px;
+    }
+}
+

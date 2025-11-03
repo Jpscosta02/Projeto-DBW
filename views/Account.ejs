@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Account</title>
+    <link rel="stylesheet" href="/css/header.css">
+    <link rel="stylesheet" href="/css/footer.css">
+    <link rel="stylesheet" href="/css/Account.css">
+    <script src="https://kit.fontawesome.com/466acf7aec.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <%- include('./partials/header.ejs') %>
+    <div class="background">
+        <div class="container">
+            <div class="account-details">
+                <div class="profile-img">
+                    <% if (imagem) { %>
+                        <img src="\uploads\<%= imagem.avatar %>" class="image-profile">
+                        <form action="/Account/update-image" method="post" enctype="multipart/form-data" class="choose-files">
+                            <label for="file" class="choose-file">
+                                <input type="file" name="avatar" accept="image/*" id="file">
+                                <p id="file">Choose file</p>
+                            </label>
+                            <input type="submit" value="Update Picture">
+                        </form>
+                    <% }else{ %>
+                        <img src="\imagens\avatar.png" class=image-profile>
+                        <form action="/Account/upload-image" method="post" enctype="multipart/form-data" class="choose-files">
+                            <label for="file" class="choose-file">
+                                <input type="file" name="avatar" accept="image/*" id="file">
+                                <p id="file">Choose file</p>
+                            </label>
+                            <input type="submit" value="Add Picture">
+                        </form>
+                    <% } %>
+                </div>
+                <h1>Account Details</h1>
+                <div class="account-id">
+                    <p class="id-details">Account ID :</p>
+                    <p><%= ID %></p>
+                </div>
+                <div class="username">
+                    <p class="user-details">Username:</p>
+                    <p><%= username%></p>
+                </div>
+                <div class="email-acc">
+                    <p class="email-details">Email:</p>
+                    <p><%= email %></p>
+                </div>
+                <div class="planos-details">
+                    <p class="plano">Current plan:<p>
+                    <p>Plano ativo</p>
+                </div>
+            </div>
+            <form action="/Account/Logout" method="post">
+                <input type="submit" value="LOG OUT">
+            </form>
+        </div>
+    </div>
+    
+
+    <%- include('./partials/footer.ejs') %>
+</body>
+</html>

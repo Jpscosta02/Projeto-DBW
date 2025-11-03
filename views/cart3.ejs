@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plan Gym</title>
+    <link rel="stylesheet" href="/css/cart3.css">
+    <link rel="stylesheet" href="/css/footer.css">
+    <link rel="stylesheet" href="/css/header.css">
+    <script src="https://kit.fontawesome.com/466acf7aec.js" crossorigin="anonymous"></script>
+</head>
+<body> 
+    <%- include('./partials/header.ejs') %>
+
+    <div>
+        <div class="container">
+            <div class="rectangle-left-b">
+                <div class="rectangle-left-s">
+                    <h1>My cart</h1>
+                    <h2 id="plan">Gym</h2>
+                    <p id="details">Evaluation<br>Free Parking<br>1-year Loyalty Program<br>Full Gym Access<br> (9 am to 10 pm)</p>
+                    <p2 id="plan-price">29,99€</p2>
+                </div>
+                <a class= "button-Gym">
+                    <h1> Gym</h1>
+                </a>
+            </div>
+            <div class="rectangle-right">
+                <h1>Summary</h1>
+                <p id="plan-payment">1 month Gym<br><br>Tax:</p>
+                <p2 id="price">19,99€<br><br>1,99€</p2>
+                <p3>Total price:</p3>
+                <p4 id="total-price">21,98€</p4>
+                <a class="rectangle-checkout">
+                    <h1>Proceed to checkout</h1>
+                </a>
+            </div>
+        </div>
+        <div class = "other-plans">
+            <h1>Other Plans:</h1> 
+            <a class= "button-mmaClassesGym">
+                <h1> MMA classes + Gym</h1>
+            </a>
+            <a class="button-mma">
+                <h1>MMA classes</h1>
+            </a>
+        </div>
+    </div>
+
+    <%- include('./partials/footer.ejs') %>
+
+    <script>
+        document.querySelector(".button-mmaClassesGym").addEventListener("click", function(event) {
+            event.preventDefault(); 
+            
+            let priceMmaGym = "39,99€";
+            
+            document.getElementById("plan").innerText = "MMA classes + Gym";
+            document.getElementById("plan-price").innerText = priceMmaGym;
+            document.getElementById("details").innerText = "Evaluation \n Free Parking \n 1-Year Loyalty Program \n 3 Classes per Week \n Tournaments \n Full Gym Access \n(9 am to 10 pm)";
+            
+            document.getElementById("plan-payment").innerText = "1 month MMA classes+Gym \n \n Tax:";
+            document.getElementById("price").innerText = priceMmaGym + "\n \n 1,99€";
+            document.getElementById("total-price").innerText = "41,98€";
+           
+            document.querySelector(".rectangle-left-s").classList.remove("nova-imagem-Gym");
+            document.querySelector(".rectangle-left-s").classList.remove("nova-imagem-mma");
+ 
+            document.querySelector(".rectangle-left-s").classList.add("nova-imagem-mmaGym");      
+        });
+
+        
+        document.querySelector(".button-Gym").addEventListener("click", function(event) {
+            event.preventDefault(); 
+            
+            let priceGym = "29,99€";
+            
+            document.getElementById("plan").innerText = "Gym";
+            document.getElementById("plan-price").innerText = priceGym;
+            document.getElementById("details").innerText = "Evaluation \n Free Parking \n 1-Year Loyalty ProgramFull \n Gym Access \n (9 am to 10 pm)";
+            
+            document.getElementById("plan-payment").innerText = "1 month GYM \n \n Tax:";
+            document.getElementById("price").innerText = priceGym + "\n \n 1,99€";
+            document.getElementById("total-price").innerText = "31,98€";
+            
+            document.querySelector(".rectangle-left-s").classList.remove("nova-imagem-mmaGym");
+            document.querySelector(".rectangle-left-s").classList.remove("nova-imagem-mma");
+
+            document.querySelector(".rectangle-left-s").classList.add("nova-imagem-Gym");
+        });
+
+
+        document.querySelector(".button-mma").addEventListener("click", function(event) {
+            event.preventDefault();
+            
+            let priceGym = "19,99€";
+            
+            document.getElementById("plan").innerText = "MMA classes";
+            document.getElementById("plan-price").innerText = priceGym;
+            document.getElementById("details").innerText = "Assessment \n Free Parking \n 1-year Loyalty Program \n 3 Classes per Week \n Tournaments";
+            
+            document.getElementById("plan-payment").innerText = "1 month MMA CLASSES \n \n Tax:";
+            document.getElementById("price").innerText = priceGym + "\n \n 1,99€";
+            document.getElementById("total-price").innerText = "21,98€";
+            
+            document.querySelector(".rectangle-left-s").classList.remove("nova-imagem-Gym");
+            document.querySelector(".rectangle-left-s").classList.remove("nova-imagem-mmaGym");
+        
+            document.querySelector(".rectangle-left-s").classList.add("nova-imagem-mma");
+        });
+    </script>
+
+    
+
+</body>
+</html> 

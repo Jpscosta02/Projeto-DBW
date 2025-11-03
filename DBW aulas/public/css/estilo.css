@@ -1,0 +1,76 @@
+.logotipo{
+    width: 50px;
+    color:red;
+    height: 50px;
+    float: left;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.naveg{
+background-color: lightgrey;
+}
+
+.naveg >a {
+    float:left;
+    color:black;
+    text-align:center;
+    text-decoration:none;
+    margin-top: 14px;
+    margin-bottom: 16px;
+}
+
+.naveg >a:hover{
+    color:blueviolet;
+}
+
+table{
+    width: 100%;
+    table-layout: fixed;
+    text-align: center;
+    margin-top: 20px;
+    border: 20px lightblue solid;
+}
+
+.fundo_t{
+    background-color: lightblue;
+}
+
+.imagem{
+    margin:auto;
+    display:block;
+}
+
+img{
+    height: 100px;
+    width: 100px;
+}
+
+img:hover{
+    width:200px;
+    height:200px;
+    transition: all 1s ease-in-out;
+}
+
+h1,h2{
+    text-align:center;
+    color:grey;
+}
+
+.footer{
+    position:fixed;
+    bottom:0px;
+    left:0px;
+    width: 100%;
+    background-color: black;
+    color:white;
+    text-align: center;
+}
+
+@media screen and (max-widht:540px) {
+    .naveg >a{
+        float:left;
+        width: 100%;
+    }
+    .logo
+}

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/css/header.css">
+    <link rel="stylesheet" href="/css/contacts.css">
+    <link rel="stylesheet" href="/css/footer.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,1,0" />
+    <script src="https://kit.fontawesome.com/466acf7aec.js" crossorigin="anonymous"></script>
+    <title>Contacts</title>
+</head>
+<body>
+  <%- include('./partials/header.ejs') %>
+  <div class="container">
+    <aside class="contactos">
+      <div class="telefone">
+        <span class="material-symbols-outlined">call</span>
+        <p>291 500 600</p>
+        <p>+351 920 000 000</p>
+      </div>
+      <div class="email1">
+        <i class="fa-regular fa-envelope"></i>
+        <p>mmaclub@gmail.com</p>
+      </div>
+      <div class="morada1">
+        <span class="material-symbols-outlined">location_on</span>
+        <p>St. saint Andrew</p>
+      </div>
+    </aside>
+    <div class="contact-us">
+      <h1> Virtual Assistant</h1>
+      <div class="assistant">
+        <span class="fa-solid fa-headset"></span>
+          <% if (resposta) { %>
+            <p class="respostaIa"><%= resposta %></p>
+            <% } else { %>
+            <p class="respostaIa">Hi! How can i help you?</p>
+            <% } %>
+      </div>
+      <form action="/contacts" method="post" class="chat-form">
+            <input type="text" id="duvida" name="duvida" class="chat-input" placeholder="Type your question">
+            <button type="submit" class="chat-button">
+              <span class="material-symbols-outlined">send</span>
+            </button>
+      </form>
+      
+    </div>
+  </div>
+  <%- include('./partials/footer.ejs') %>
+</body>
+</html>

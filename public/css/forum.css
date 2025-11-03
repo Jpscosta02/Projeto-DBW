@@ -1,0 +1,287 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+form {
+    display: flex;
+    position: relative;
+    bottom: 0;
+    width: 75%;
+    left: 15%;
+    background-color: #ffe7e7;
+    border-radius: 5px; 
+    box-shadow: 0px 0px 9px 0px #C85050;
+    padding: 10px;
+    margin-top: 20px; 
+    margin-bottom: 20px; 
+}
+
+input[type="text"] {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #000000;
+    border-radius: 5px 0 0 5px;
+    font-size: 14px;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: #C85050;
+    color: #fff;
+    border: 1px solid #000000;
+    border-radius: 0 5px 5px 0;
+    cursor: pointer;
+    margin-left: 10px; 
+    transition: transform 0.3s ease;
+    font-size: 14px;
+}
+
+button:hover {
+    transform: rotate(5deg);
+    background-color: #ff0000;
+    border: 1px solid #000000; 
+}
+
+.container {
+    display: flex;
+    flex-direction: row;
+    padding:20px 100px;
+    gap:20px;
+
+}
+
+.message-container {
+    position: relative;
+    flex-grow: 1;
+    height: 500px; 
+    overflow-y: auto;
+    border: 1px solid #000000;
+    border-radius: 10px;
+    padding: 10px;
+    background-color: #ffe7e7;
+    box-shadow: 0px 0px 9px 0px #C85050; 
+}
+
+.user-list-container {
+    position: relative;
+    width: 10%;
+    background-color: #ffe7e7;
+    border: 1px solid #000000;
+    border-radius: 5px;
+    padding: 10px;
+    max-height: 600px;
+    overflow-y: auto;
+    font-size: 16px;
+    box-shadow: 0px 0px 9px 0px #C85050;
+}
+
+.user-list {
+    list-style-type: none;
+    padding: 0;
+}
+
+.user-list li {
+    margin-bottom: 5px;
+}
+
+
+.sent {
+    text-align: right;
+    margin-left: auto;
+    background-color: #fc9393; 
+    color: black; 
+    padding: 8px; 
+    border-radius: 10px; 
+    max-width: 70%; 
+    margin-bottom: 10px; 
+    font-size:14px;
+    word-wrap: break-word;
+}
+
+.received {
+    text-align: left;
+    margin-right: auto;
+    background-color: #fff7f7; 
+    color: #000; 
+    padding: 8px;
+    border-radius: 10px; 
+    max-width: 70%; 
+    margin-bottom: 10px; 
+    font-size:14px;
+    word-wrap: break-word;
+}
+
+.joined {
+    text-align: center;
+    background-color: #B4E6B4;
+    color: black; 
+    padding: 8px; 
+    border-radius: 10px; 
+    max-width: 50%; 
+    margin: 10px auto;
+    font-size:18px;
+}
+
+.left {
+    text-align: center;
+    background-color: #fc4e4e; 
+    color: black; 
+    padding: 8px; 
+    border-radius: 10px; 
+    max-width: 50%; 
+    margin: 10px auto; 
+    font-size:18px;
+}
+
+
+@keyframes slideInFromLeft {
+    from {
+        transform: translateX(-100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@keyframes slideInFromRight {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@keyframes flip {
+    0% {
+        transform: rotateY(0);
+    }
+    100% {
+        transform: rotateY(360deg);
+    }
+}
+
+.sent, .received, .joined, .left {
+    animation-duration: 0.5s;
+    animation-fill-mode: both;
+}
+
+.sent {
+    animation-name: slideInFromRight;
+}
+
+.received {
+    animation-name: slideInFromLeft;
+}
+
+.joined, .left {
+    animation-name: flip;
+}
+
+@media screen and (max-width: 1433px) {
+    .user-list-container {
+        font-size: 14px;
+    }
+}
+
+@media screen and (max-width: 832px) {
+    .user-list-container {
+        font-size: 12px;
+    }
+    .sent {
+        font-size:12px;
+    }
+    
+    .received {
+        font-size:12px;
+    }
+    
+    .joined {
+        font-size:14px;
+    }
+    
+    .left {
+        font-size:14px;
+    }
+    
+}
+
+@media screen and (max-width: 832px) {
+    .user-list-container {
+        font-size: 10px;
+        width:  14%;
+    }
+    .sent {
+        font-size:10px;
+    }
+    
+    .received {
+        font-size:10px;
+    }
+    
+    .joined {
+        font-size:12px;
+    }
+    
+    .left {
+        font-size:12px;
+    }
+    input[type="text"] {
+        font-size: 12px;
+    }
+    
+    button {
+        font-size: 12px;
+    }
+
+    .message-container {
+        width: 54%; 
+    }
+}
+
+
+@media screen and (max-width: 432px) {
+    .user-list-container {
+        font-size: 10px;
+        width:  16%;
+    }
+    .sent {
+        font-size:9px;
+    }
+    
+    .received {
+        font-size:9px;
+    }
+    
+    .joined {
+        font-size:11px;
+    }
+    
+    .left {
+        font-size:11px;
+    }
+    input[type="text"] {
+        font-size: 10px;
+    }
+    
+    button {
+        font-size: 10px;
+    }
+
+    .message-container {
+        width: 50%; 
+    }
+}

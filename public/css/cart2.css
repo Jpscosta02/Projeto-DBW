@@ -1,0 +1,575 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    display: flex;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.rectangle-left-b {
+    position: relative;
+    width: 50%;
+    height: 400px;
+    margin-left: 5%; 
+    margin-top: 7%; 
+    background: #787878;
+}
+
+
+.rectangle-left-s {
+    position: relative;
+    width: 90%;
+    height: 75%;
+    left: 50%; 
+    top: 50%; 
+    transform: translate(-50%, -50%); 
+    background: #D9D9D9;
+    background-image: url(../imagens/plans-center.png), url(../imagens/cart.png);
+    background-position: 12% 50%, 22% 13%; 
+    background-repeat: no-repeat, no-repeat; 
+    background-size: 38% 50%, 4% 7%;
+}
+
+
+.rectangle-left-s {
+    display: flex;
+}
+
+
+.rectangle-left-s h1 {
+    font-size: 26px; 
+    position: absolute;
+    left: 7%; 
+    bottom: 80%; 
+}
+
+.rectangle-left-s h2,
+.rectangle-left-s p,
+.rectangle-left-s p2 {
+    position: absolute;
+    left: 73%; 
+    transform: translateX(-50%); 
+    text-align: center; 
+    white-space: nowrap; /* evitar que o texto passe para a linha seguinte */
+}
+
+
+.rectangle-left-s h2 {
+    font-size: 26px; 
+    bottom: 80%; 
+}
+
+.rectangle-left-s p {
+    font-size: 23px; 
+    bottom: 20%; 
+}
+
+.rectangle-left-s p2 {
+    font-size: 26px; 
+    bottom: 10%; 
+    color: #5f5f5f;
+}
+
+.rectangle-right {
+    position: relative;
+    width: 27%;
+    height: 450px;
+    margin-left: 5%; 
+    margin-top: 5%; 
+    background: #D9D9D9;
+    background-image:  url(../imagens/cart.png);
+    background-position:  37% 15%; /* Define a posição da imagem */
+    background-repeat:  no-repeat; /* Impede a repetição da imagem */
+    background-size:  6% 6%;
+    
+}
+
+
+.rectangle-right h1 {
+    font-size: 26px; 
+    position: absolute;
+    width: 100%; 
+    left: 7%;
+    bottom: 80%; 
+}
+
+.rectangle-right p {
+    font-size: 23px; 
+    position: absolute;
+    left: 5%;
+    bottom: 55%; 
+}
+
+.rectangle-right p2 {
+    font-size: 23px; 
+    position: absolute;
+    right: 5%;
+    bottom: 55%; 
+}
+
+.rectangle-right p3 {
+    font-size: 28px; 
+    position: absolute;
+    left: 5%;
+    bottom: 25%; 
+    font-weight: bold;
+}
+
+.rectangle-right p4 {
+    font-size: 30px; 
+    position: absolute;
+    right: 5%;
+    bottom: 25%; 
+    font-weight: bold;
+}
+
+.rectangle-checkout { 
+    position: absolute;
+    bottom: 10px; 
+    left: 50%; 
+    transform: translateX(-50%);
+    width: 80%;
+    height: 35px;
+    background-color: red;
+    border-radius: 15px; 
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-weight: bold;
+}
+
+.rectangle-checkout:hover {
+    background-color: darkred; /* Altera a cor de fundo ao passar o mouse sobre o botão */
+}
+
+.rectangle-checkout h1 {
+    font-size: 26px; 
+    text-align: center;
+    position: absolute;
+    width: 85%; 
+    bottom: 3px;
+    color: #ffffff;
+}
+
+.other-plans { 
+    display: flex; 
+    margin-bottom: 20px;
+    margin-left: 5%
+}
+
+.other-plans h1 {
+    font-size: 28px;
+}
+
+
+
+
+.button-mma,
+.button-Gym {
+    width: 20%;
+    height: 7%;
+    margin-left: 7px; /* Adiciona espaço entre os botões */
+    background-color: rgb(46, 35, 118);
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.button-mmaClassesGym {
+    position: relative;
+    bottom: 72%; 
+    left: 7%;
+    width: 30%;
+    height: 7%; 
+    background-color: rgb(46, 35, 118);
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    color: white;
+    font-weight: bold;
+    font-size: 10px;
+}
+
+
+.nova-imagem-mmaGym {
+    background-image: url(../imagens/plans-center.png), url(../imagens/cart.png);
+}
+
+.nova-imagem-Gym {
+    background-image: url(../imagens/plans-right.png), url(../imagens/cart.png);
+}
+
+
+.nova-imagem-mma {
+    background-image: url(../imagens/planos-left.png), url(../imagens/cart.png);
+}
+
+
+/* retangulo RIGHT */
+@media screen and (max-width: 1320px){
+    
+    .rectangle-right h1 {
+        font-size: 20px; 
+    }
+    
+    .rectangle-right p {
+        font-size: 17px; 
+    }
+    
+    .rectangle-right p2 {
+        font-size: 17px; 
+    }
+    
+    .rectangle-right p3 {
+        font-size: 22px; 
+    }
+    
+    .rectangle-right p4 {
+        font-size: 24px; 
+    }
+    .rectangle-right {
+        background-size: 4% 4%; 
+        background-position: 40% 16%
+    }
+    .rectangle-left-s {
+        background-position: 12% 50%, 28% 13%; 
+        background-size: 38% 50%, 4% 7%;
+    }
+    }
+    
+    @media screen and (max-width: 980px){
+        
+        .rectangle-right h1 {
+            font-size: 15px; 
+        }
+        
+        .rectangle-right p {
+            font-size: 12px; 
+        }
+        
+        .rectangle-right p2 {
+            font-size: 12px; 
+        }
+        
+        .rectangle-right p3 {
+            font-size: 17px; 
+        }
+        
+        .rectangle-right p4 {
+            font-size: 19px; 
+        }
+        .rectangle-right {
+            background-size: 3% 3%; 
+            background-position: 40% 17%
+        }
+        .rectangle-checkout { 
+            width: 80%;
+            height: 25px;
+        }
+        .rectangle-checkout h1 {
+            font-size: 15px; 
+        }
+        }
+    
+        
+    @media screen and (max-width: 780px){
+        
+        .rectangle-right h1 {
+            font-size: 10px; 
+        }
+        
+        .rectangle-right p {
+            font-size: 7px; 
+        }
+        
+        .rectangle-right p2 {
+            font-size: 7px; 
+        }
+        
+        .rectangle-right p3 {
+            font-size: 12px; 
+        }
+        
+        .rectangle-right p4 {
+            font-size: 14px; 
+        }
+        .rectangle-right {
+            background-size: 0% 0%; 
+            background-position: 40% 17%;
+            width: 27%;
+            height: 350px;
+            margin-left: 5%; 
+            margin-top: 12%; 
+            margin-bottom: 6%; 
+        }
+        .rectangle-checkout { 
+            width: 80%;
+            height: 15px;
+        }
+        }
+    
+    @media screen and (max-width: 550px){
+        .rectangle-right h1 {
+            font-size: 9px; 
+        }
+        
+        .rectangle-right p {
+            font-size: 7px; 
+        }
+        
+        .rectangle-right p2 {
+            font-size: 7px; 
+        }
+        
+        .rectangle-right p3 {
+            font-size: 10px; 
+        }
+        
+        .rectangle-right p4 {
+            font-size: 10px; 
+        }
+        .rectangle-right {
+            background-size: 0% 0%; 
+            background-position: 40% 17%;
+            width: 27%;
+            height: 270px;
+            margin-left: 5%; 
+            margin-top: 19%; 
+            margin-bottom: 6%; 
+        }
+        .rectangle-checkout { 
+            width: 80%;
+            height: 13px;
+        }
+        .rectangle-checkout h1 {
+            font-size: 6px; 
+        }
+    }
+    
+    
+    
+    /* retangulo LEFT */
+    @media screen and (max-width: 1310px){
+    .button-mmaClassesGym {
+        bottom: 71%; 
+        left: 7%;
+        width: 20%;
+        height: 5%; 
+        font-size: 5px;
+    }
+    }
+
+    @media screen and (max-width: 980px){
+    
+    .rectangle-left-s {
+        background-position: 12% 50%, 28% 14%; 
+        background-size: 38% 50%, 3% 6%;
+    }
+    
+    
+    .rectangle-left-s h1 {
+        font-size: 20px; 
+        left: 7%; 
+        bottom: 80%; 
+    }
+    
+    .rectangle-left-s h2,
+    .rectangle-left-s p,
+    .rectangle-left-s p2 {
+        position: absolute;
+        left: 73%; 
+        white-space: nowrap; 
+    }
+    
+    
+    .rectangle-left-s h2 {
+        font-size: 20px; 
+        bottom: 80%; 
+    }
+    
+    .rectangle-left-s p {
+        font-size: 14px; 
+        bottom: 32%; 
+    }
+    
+    .rectangle-left-s p2 {
+        font-size: 20px; 
+        bottom: 10%; 
+    }
+    .button-mmaClassesGym {
+        bottom: 70%; 
+        left: 7%;
+        width: 20%;
+        height: 4%; 
+        font-size: 4px;
+    }
+    }
+    
+    @media screen and (max-width: 780px){
+        
+    .rectangle-left-s {
+        background-position: 12% 50%, 28% 14%; 
+        background-size: 38% 37%, 3% 6%;
+    }
+    
+    
+    .rectangle-left-s h1 {
+        font-size: 15px; 
+        left: 7%; 
+        bottom: 80%; 
+    }
+    
+    .rectangle-left-s h2,
+    .rectangle-left-s p,
+    .rectangle-left-s p2 {
+        left: 73%; 
+        white-space: nowrap; 
+    }
+    
+    
+    .rectangle-left-s h2 {
+        font-size: 15px; 
+        bottom: 80%; 
+    }
+    
+    .rectangle-left-s p {
+        font-size: 11px; 
+        bottom: 35%; 
+    }
+    
+    .rectangle-left-s p2 {
+        font-size: 15px; 
+        bottom: 15%; 
+    }
+    .button-mmaClassesGym {
+        bottom: 70%; 
+        left: 7%;
+        width: 20%;
+        height: 4%; 
+        font-size: 3px;
+    }
+    .rectangle-left-b {
+        width: 50%;
+        height: 300px;
+        margin-left: 5%; 
+        margin-top: 15%; 
+        background: #787878;
+    }
+    }
+    
+    @media screen and (max-width: 550px){
+        
+        .rectangle-left-s {
+            background-position: 12% 50%, 34% 14%; 
+            background-size: 37% 34%, 0% 0%;
+        }
+        
+        .rectangle-left-s h1 {
+            font-size: 12px; 
+            left: 7%; 
+            bottom: 80%; 
+        }
+        
+        .rectangle-left-s h2,
+        .rectangle-left-s p,
+        .rectangle-left-s p2 {
+            left: 73%; 
+            white-space: nowrap; 
+        }
+        
+        
+        .rectangle-left-s h2 {
+            font-size: 11px; 
+            bottom: 80%; 
+        }
+        
+        .rectangle-left-s p {
+            font-size: 7px; 
+            bottom: 35%; 
+        }
+        
+        .rectangle-left-s p2 {
+            font-size: 11px; 
+            bottom: 15%; 
+        }
+        .button-mmaClassesGym {
+            bottom: 68%; 
+            left: 7%;
+            width: 22%;
+            height: 3%; 
+            font-size: 2px;
+        }
+        .rectangle-left-b {
+            width: 50%;
+            height: 220px;
+            margin-left: 5%; 
+            margin-top: 23%; 
+            background: #787878;
+        }
+        }
+    
+    
+    
+    
+    /* OTHER PLANS */
+    @media screen and (max-width: 1310px){  
+        .other-plans h1 {
+            font-size: 19px;
+        }
+        
+        .button-mma,
+        .button-Gym {
+            width: 20%;
+            height: 7%;
+            margin-left: 7px; 
+        }
+    }
+    
+    @media screen and (max-width: 890px){
+        .other-plans h1 {
+            font-size: 15px;
+        }
+        
+        .button-mma,
+        .button-Gym {
+            width: 20%;
+            height: 7%;
+            margin-left: 7px; 
+        }
+    }
+    
+    @media screen and (max-width: 780px){  
+        .other-plans h1 {
+            font-size: 11px;
+        }
+        
+        .button-mma,
+        .button-Gym {
+            width: 20%;
+            height: 7%;
+            margin-left: 7px; 
+        }
+    }
+    
+    @media screen and (max-width: 515px){  
+        .other-plans h1 {
+            font-size: 7px;
+        }
+        
+        .button-mma,
+        .button-Gym {
+            width: 20%;
+            height: 7%;
+            margin-left: 7px; 
+        }
+    }

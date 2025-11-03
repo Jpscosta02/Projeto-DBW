@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Member login</title>
+    <link rel="stylesheet" href="/css/login.css">
+    <script src="https://kit.fontawesome.com/466acf7aec.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div class="background_image">
+        <nav class="nav">
+            <div class="logo-container">
+                <img src="/imagens/logotipo.png" class="logo"></img>
+                <a href="/">MMA CLUB</a>
+            </div>
+            
+        </nav>
+        <div class="container">
+            <div class="header-form">
+                <img src="/imagens/avatar.png">
+                <header>MEMBER LOGIN</header>
+            </div>
+        <form action="/" method="post">
+            <div class="field">
+                <span class="fa fa-user"></span>
+                <input type="text" placeholder="Username" id="username" name="username">
+            </div>
+            <div class="field space">
+                <span class="fa fa-lock"></span>
+                <input type="password" class="password" placeholder="Password" id="password" name="password">
+                <span class="show" onclick="">SHOW</span>
+            </div>
+            <div class="field submit">
+                <input type="submit" value="LOGIN" id="LOGIN">
+            </div>
+            <div class="signup">Don't have account?
+                <a href="/Signup">Signup Now</a>
+            </div>
+            <script src="/js/showpass.js"></script>
+        </form>
+        </div>
+    </div>
+</body>
+</html>

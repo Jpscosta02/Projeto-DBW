@@ -1,0 +1,23 @@
+<header>
+    <nav class="nav">
+            <div class="logo">
+                <img src="/imagens/logotipo.png" class="logo-img">
+                <a href="/index">MMA CLUB</a>
+            </div>
+            <input type="checkbox" id="menu-butao">
+            <label for="menu-butao" class="menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </label>
+            <ul>
+                <li><a href="/Forum" class="border-bottom">Fórum</a></li>
+                <li><a href="/Aboutus" class="border-bottom">About us</a></li>
+                <li><a href="/MobileApp" class="border-bottom">Mobile App</a></li>
+                <li><a href="/contacts" class="border-bottom">Contacts</a></li>
+                <% if (imagem) { %>
+                    <li><a href="/Account"><img src="\uploads\<%= imagem.avatar %>" class="img-profile"></a></li>
+                <% }else{ %>
+                    <li><a href="/Account"><img src="\imagens\avatar-header.png" class="img-profile"></a></li>
+                <% } %>
+            </ul>
+    </nav>
+</header>

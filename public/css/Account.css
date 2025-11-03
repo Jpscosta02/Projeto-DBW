@@ -1,0 +1,162 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+.container{
+    position: relative;
+    height: calc(100vh - 82.2px - 96.8px);
+    padding: 2% 25%;
+    width: 100%;
+    font-family: 'Poppins',sans-serif;
+    display: block;
+    color:black;
+}
+
+.profile-img{
+    text-align: center;
+}
+
+.image-profile{
+    width: 150px;
+    height: 150px;
+    border: 3px solid black;
+    border-radius: 55%;
+}
+
+.choose-files{
+    display: flex;
+    gap: 10px;
+}
+
+.choose-file{
+    background-color: #BF0000;
+    text-align: center;
+    padding:10px 10px;
+    border-radius: 5px;
+    margin-left: 40px;
+}
+
+.choose-file p{
+    text-align: center;
+    background: #BF0000;
+    color: black;
+    font-size: 18px;
+    letter-spacing: 1px;
+    font-weight: 600;
+    cursor:pointer;
+    font-family: 'Montserrat',sans-serif;
+    white-space: nowrap;
+}
+
+input[type="file"]{
+    display: none;
+}
+
+.account-details h1{
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+
+
+.account-id, .username, .email-acc, .planos-details{
+    display: flex;
+    flex-direction: row;
+    border-bottom: 2px solid grey;
+    margin-bottom: 15px;
+    padding: 5px 0px;
+}
+
+.id-details, .user-details, .email-details,.plano{
+    width: 150px;
+    color: grey;
+}
+
+
+form{
+    text-align: center;
+    justify-content: center;
+}
+
+form input{
+    border:none;
+    outline:none;
+    font-size: 16px;
+    font-family: 'Poppins', sans-serif;
+    border-radius: 5px;
+    padding: 5px 10px;
+}
+
+input[type="submit"]{
+    background: #BF0000;
+    border: 1px solid #2691;
+    color: black;
+    font-size: 18px;
+    letter-spacing: 1px;
+    font-weight: 600;
+    cursor:pointer;
+    font-family: 'Montserrat',sans-serif;
+}
+
+
+@media  screen and (max-width: 1200px) {
+    .container{
+        padding: 10px 300px;
+    }
+}
+
+@media screen and (max-width:940px){
+    .container{
+      height: calc(100vh - 71.2px - 96.8px);
+    }
+  }
+
+@media  screen and (max-width: 1000px) {
+    .container{
+        padding: 10px 200px;
+    }
+}
+
+@media screen and (max-width: 841px) {
+    .container{
+      height: calc(100vh - 71.2px - 88.8px);
+    }
+  }
+
+@media  screen and (max-width: 800px) {
+    .container{
+        padding: 10px 100px;
+    }
+}
+
+@media screen and (max-width: 670px){
+    .container{
+      height: calc(100vh - 71.2px - 76.8px);
+    }
+}
+
+@media  screen and (max-width: 600px) {
+    .container{
+        padding: 10px 50px;
+    }
+    .id-details, .user-details, .email-details,.plano{
+        width: 100px;
+        color: grey;
+    }
+    .account-details p {
+        font-size: 0.8rem;
+    }
+}
+
+@media  screen and (min-height: 711px) {
+    .container{
+        position:relative;
+        top: 50%;
+        left:50%;
+        transform: translate(-50%,0%);
+    }
+
+    
+}

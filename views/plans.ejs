@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plans</title>
+    <link rel="stylesheet" href="/css/plans.css">
+    <link rel="stylesheet" href="/css/footer.css">
+    <link rel="stylesheet" href="/css/header.css">
+    <script src="https://kit.fontawesome.com/466acf7aec.js" crossorigin="anonymous"></script>
+</head>
+<body> 
+    <%- include('./partials/header.ejs') %>
+
+    <div class="rectangle-container">
+        <div class="rectangle-left">
+            <h1>MMA classes</h1>
+            <h2>19.99€/month</h2>
+            <p>Assessment<br>Free Parking<br>1-year Loyalty Program<br>3 Classes per Week<br>Tournaments</p>
+            <a href="/cart" class="rectangle-select">
+                <h1>SELECT</h1>
+            </a>
+        </div>
+        <div  class="rectangle-center">
+            <h1>MMA classes + Gym</h1>
+            <h2>39.99€/month</h2>
+            <p> <br> Evaluation <br> Free Parking<br>1-Year Loyalty Program<br>3 Classes per Week<br>Tournaments<br>Full Gym Access (9 am to 10 pm)</p> 
+            <a href="/cart2" class="rectangle-select">
+                <h1>SELECT</h1>
+            </a>
+        </div>
+        <div class="rectangle-right">
+            <h1>Gym</h1>
+            <h2>29.99€/month</h2>
+            <p>Evaluation <br> Free Parking <br> 1-Year Loyalty Program <br> Full Gym Access (9 am to 10 pm)</p>
+            <a href="/cart3" class="rectangle-select">
+                <h1>SELECT</h1>
+            </a>
+        </div>
+        
+    </div>
+
+    <%- include('./partials/footer.ejs') %>
+</body>
+</html>

@@ -1,0 +1,223 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.background_image {
+    position: relative;
+    z-index: -1;
+    background: url('../imagens/cage.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+.container1,
+.container2,
+.container3 {
+    display: flex;
+    align-items: center;
+}
+
+
+.rectangle-up,
+.rectangle-mid,
+.rectangle-bot {
+    position: relative;
+    padding: 20px;
+    width: 45%; 
+    transform: translateX(-50%);
+    background: black; 
+    text-align: justify;
+    font-weight: bold;
+    color: white;
+    height: 200px; 
+    opacity: 0.8;
+    left: 50%;
+    margin-top: 20px; 
+    margin-bottom: 20px;
+}
+
+.rectangle-up p,
+.rectangle-mid p,
+.rectangle-bot p {
+    font-size: 20px; 
+}
+
+.rectangle-up h1,
+.rectangle-mid h1,
+.rectangle-bot h1 {
+    font-size: 30px; 
+    color: rgb(173, 216, 230);;
+    text-align: left;
+    text-decoration: overline underline wavy  rgb(173, 216, 230);
+}
+
+.container1 img,
+.container2 img,
+.container3 img {
+    position: relative;
+    max-width: 15%;
+    transform: translateX(-50%);
+    left: 30%; 
+    z-index: 1; 
+    margin: 0;
+    height: 200px;
+    margin-top: 20px; 
+    margin-bottom: 20px;
+}
+
+
+
+
+@media screen and (max-width:1281px){
+    .rectangle-up h1,
+    .rectangle-mid h1,
+    .rectangle-bot h1 {
+        font-size: 26px; 
+}
+}
+
+@media screen and (max-width:1154px){
+    .container1 img,
+    .container2 img,
+    .container3 img {
+        max-width: 17%;    
+}
+}
+
+@media screen and (max-width:1121px){
+    .container1 img,
+    .container2 img,
+    .container3 img {
+        max-width: 17%;
+        height: 180px;   
+    }
+
+    .rectangle-up,
+    .rectangle-mid,
+    .rectangle-bot {
+        height: 180px; 
+    }
+
+    .rectangle-up p,
+    .rectangle-mid p,
+    .rectangle-bot p {
+        font-size: 16px; 
+    }
+
+    .rectangle-up h1,
+    .rectangle-mid h1,
+    .rectangle-bot h1 {
+        font-size: 21px; 
+    }  
+}
+
+@media screen and (max-width:923px){
+    .container1 img,
+    .container2 img,
+    .container3 img {
+        max-width: 20%;
+        height: 150px;   
+    }
+
+    .rectangle-up,
+    .rectangle-mid,
+    .rectangle-bot {
+        height: 150px; 
+    }
+
+    .rectangle-up p,
+    .rectangle-mid p,
+    .rectangle-bot p {
+        font-size: 12px; 
+    }
+
+    .rectangle-up h1,
+    .rectangle-mid h1,
+    .rectangle-bot h1 {
+        font-size: 17px; 
+    }  
+}
+
+@media screen and (max-width:765px){
+    .container1 img,
+    .container2 img,
+    .container3 img {
+        height: 130px;   
+    }
+
+    .rectangle-up,
+    .rectangle-mid,
+    .rectangle-bot {
+        height: 130px; 
+    }
+
+    .rectangle-up p,
+    .rectangle-mid p,
+    .rectangle-bot p {
+        font-size: 9px; 
+    }
+
+    .rectangle-up h1,
+    .rectangle-mid h1,
+    .rectangle-bot h1 {
+        font-size: 14px; 
+    }  
+}
+
+@media screen and (max-width:645px){
+    .container1 img,
+    .container2 img,
+    .container3 img {
+        height: 100px;   
+    }
+
+    .rectangle-up,
+    .rectangle-mid,
+    .rectangle-bot {
+        height: 100px; 
+    }
+
+    .rectangle-up p,
+    .rectangle-mid p,
+    .rectangle-bot p {
+        font-size: 6px; 
+    }
+
+    .rectangle-up h1,
+    .rectangle-mid h1,
+    .rectangle-bot h1 {
+        font-size: 11px; 
+    }  
+}
+
+
+@media screen and (max-width:526px){
+    .container1 img,
+    .container2 img,
+    .container3 img {
+        max-width: 20%;
+        height: 70px;   
+    }
+
+    .rectangle-up,
+    .rectangle-mid,
+    .rectangle-bot {
+        height: 70px; 
+    }
+
+    .rectangle-up p,
+    .rectangle-mid p,
+    .rectangle-bot p {
+        font-size: 6px; 
+    }
+
+    .rectangle-up h1,
+    .rectangle-mid h1,
+    .rectangle-bot h1 {
+        font-size: 8px; 
+    }  
+}
